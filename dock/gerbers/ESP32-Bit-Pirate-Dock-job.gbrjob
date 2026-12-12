@@ -3,15 +3,15 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "9.0.7-9.0.7~ubuntu24.04.1"
+      "Version": "10.0.8-10.0.8~ubuntu24.04.1"
     },
-    "CreationDate": "2026-03-15T11:58:35+02:00"
+    "CreationDate": "2026-12-12T17:40:50+02:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "ESP32-Bus-Pirate-Dock",
-      "GUID": "45535033-322d-4427-9573-2d5069726174",
-      "Revision": "v1.0"
+      "Name": "ESP32-Bit-Pirate-Dock",
+      "GUID": "45535033-322d-4426-9974-2d5069726174",
+      "Revision": "1.4"
     },
     "Size": {
       "X": 80.05,
@@ -26,8 +26,8 @@
       "Layers": "Outer",
       "PadToPad": 0.1524,
       "PadToTrack": 0.1524,
-      "TrackToTrack": 0.1524,
-      "MinLineWidth": 0.1016,
+      "TrackToTrack": -0.0,
+      "MinLineWidth": 0.1524,
       "TrackToRegion": 0.1524,
       "RegionToRegion": 0.1524
     },
@@ -35,7 +35,7 @@
       "Layers": "Inner",
       "PadToPad": 0.1524,
       "PadToTrack": 0.1524,
-      "TrackToTrack": 0.1524,
+      "TrackToTrack": -0.0,
       "MinLineWidth": 0.1524,
       "TrackToRegion": 0.3,
       "RegionToRegion": 0.3
@@ -43,57 +43,57 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "ESP32-Bus-Pirate-Dock-F_Cu.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-In1_Cu.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-In1_Cu.gbr",
       "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-In2_Cu.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-In2_Cu.gbr",
       "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-B_Cu.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-B_Cu.gbr",
       "FileFunction": "Copper,L4,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-F_Paste.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-B_Paste.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-F_Silkscreen.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-B_Silkscreen.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-F_Mask.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-B_Mask.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "ESP32-Bus-Pirate-Dock-Edge_Cuts.gbr",
+      "Path": "ESP32-Bit-Pirate-Dock-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }
@@ -101,6 +101,7 @@
   "MaterialStackup": [
     {
       "Type": "Legend",
+      "Color": "White",
       "Name": "Top Silk Screen"
     },
     {
@@ -109,6 +110,7 @@
     },
     {
       "Type": "SolderMask",
+      "Color": "R0G0B0",
       "Thickness": 0.01,
       "Name": "Top Solder Mask"
     },
@@ -143,6 +145,7 @@
     },
     {
       "Type": "Dielectric",
+      "Color": "R128G128B128",
       "Thickness": 0.1,
       "Material": "FR4",
       "Name": "In2.Cu/B.Cu",
@@ -155,6 +158,7 @@
     },
     {
       "Type": "SolderMask",
+      "Color": "R0G0B0",
       "Thickness": 0.01,
       "Name": "Bottom Solder Mask"
     },
@@ -164,6 +168,7 @@
     },
     {
       "Type": "Legend",
+      "Color": "White",
       "Name": "Bottom Silk Screen"
     }
   ]

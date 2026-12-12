@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "ESP32 Bus Pirate Dock")
+		(title "ESP32 Bit Pirate Dock")
 		(date "2025-09-21")
-		(rev "v1.0")
+		(rev "${BOARD_VER}")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -148,7 +148,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "/home/admin-andrei/Downloads/esp32_bus_pirate_dock_outputs/")
+			(outputdirectory "../gerbers/")
 		)
 	)
 	(property "BOARD_VER" "1.4")
