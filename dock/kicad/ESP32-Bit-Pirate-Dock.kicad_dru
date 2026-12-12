@@ -1,5 +1,12 @@
 (version 1)
 #PCBWay Custom DRC for Kicad 7
+#
+# Selected options follow the last PCBWay order for this board, W741586ASB17:
+#   4 layers, FR-4 S1000H TG150, 1.6 mm, 1 oz outer / 1 oz inner,
+#   min track/spacing 5/5 mil (0.127 mm), min hole 0.2 mm, tented vias,
+#   HASL with lead upgraded to ENIG, black mask, white silkscreen.
+# The same floors are set in Board Setup > Constraints (min clearance/track 0.127,
+# min through-hole 0.2, min via 0.5, min via annular ring 0.15).
 
 # ----------------------------------- Minimum trace width and spacing (PICK ONE) --------------------
 
@@ -17,20 +24,20 @@
 #(condition "A.Type == 'track'"))
 
 
-# 2-layer, 1oz copper
-(rule "Minimum Trace Width and Spacing (outer layer)"
-(constraint track_width (min 0.127mm))
-(constraint clearance (min 0.127mm))
-(layer outer)
-(condition "A.Type == 'track'"))
+# 2-layer, 1oz copper (not used: this board is 4-layer)
+#(rule "Minimum Trace Width and Spacing (outer layer)"
+#(constraint track_width (min 0.127mm))
+#(constraint clearance (min 0.127mm))
+#(layer outer)
+#(condition "A.Type == 'track'"))
 
-(rule "Minimum Trace Width and Spacing (inner layer)"
-(constraint track_width (min 0.1mm))
-(constraint clearance (min 0.1mm))
-(layer inner)
-(condition "A.Type == 'track'"))
+#(rule "Minimum Trace Width and Spacing (inner layer)"
+#(constraint track_width (min 0.1mm))
+#(constraint clearance (min 0.1mm))
+#(layer inner)
+#(condition "A.Type == 'track'"))
 
-# 4-layer , 1oz and 0.5oz copper
+# 4-layer , 1oz and 0.5oz copper (PCBWay capability; finer than what was ordered)
 #(rule "Minimum Trace Width and Spacing (outer layer)"
 #(constraint track_width (min 0.09mm))
 #(constraint clearance (min 0.09mm))
@@ -43,6 +50,19 @@
 #(layer inner)
 #(condition "A.Type == 'track'"))
 
+# Order W741586ASB17: 4-layer, 1oz outer + 1oz inner, ordered as 5/5 mil  <-- SELECTED
+(rule "Minimum Trace Width and Spacing (outer layer)"
+(constraint track_width (min 0.127mm))
+(constraint clearance (min 0.127mm))
+(layer outer)
+(condition "A.Type == 'track'"))
+
+(rule "Minimum Trace Width and Spacing (inner layer)"
+(constraint track_width (min 0.127mm))
+(constraint clearance (min 0.127mm))
+(layer inner)
+(condition "A.Type == 'track'"))
+
 # ------------------------------------------------------------------------------------------------------
 
 # Drill/hole size - listed here to maintain order of rule application. Must not override rule set in Via hole/diameter size below.
@@ -52,10 +72,10 @@
 # ----------------------------------- Via hole/diameter size (PICK ONE) ------------------------------------
 
 # 2-layer standard
-(rule "Minimum Via Diameter and Hole Size"
-(constraint hole_size (min 0.3mm))
-(constraint via_diameter (min 0.5mm))
-(condition "A.Type == 'via'"))
+#(rule "Minimum Via Diameter and Hole Size"
+#(constraint hole_size (min 0.3mm))
+#(constraint via_diameter (min 0.5mm))
+#(condition "A.Type == 'via'"))
 
 # 4-layer standard
 #(rule "Minimum Via Diameter and Hole Size"
@@ -70,11 +90,13 @@
 #(constraint disallow buried_via)
 #(condition "A.Type == 'via'"))
 
-# 4-layer advanced
-#(rule "Minimum Via Diameter and Hole Size"
-#(constraint hole_size (min 0.2mm))
-#(constraint via_diameter (min 0.35mm))
-#(condition "A.Type == 'via'"))
+# Order W741586ASB17: min hole 0.2mm; 0.15mm annular ring (PCBWay minimum) -> 0.5mm via  <-- SELECTED
+# (PCBWay's tolerances page charges extra for holes < 0.3mm; the capabilities page only for < 0.2mm.)
+(rule "Minimum Via Diameter and Hole Size"
+(constraint hole_size (min 0.2mm))
+(constraint via_diameter (min 0.5mm))
+(constraint annular_width (min 0.15mm))
+(condition "A.Type == 'via'"))
 
 # 4-layer advanced
 #(rule "Minimum Via Diameter and Hole Size"
