@@ -5,9 +5,9 @@
 	(uuid "517f358b-f25c-4935-b180-fd387b8c0816")
 	(paper "A4")
 	(title_block
-		(title "ESP32 Bus Pirate Dock")
+		(title "ESP32 Bit Pirate Dock")
 		(date "2025-09-21")
-		(company "ESP32 Bus Pirate Team")
+		(company "ESP32 Bit Pirate Team")
 	)
 	(lib_symbols
 		(symbol "Analog_Switch:TMUX1574PW"
