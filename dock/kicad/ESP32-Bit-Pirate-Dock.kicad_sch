@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "ESP32 Bit Pirate Dock")
-		(date "2025-09-21")
+		(date "2026-12-12")
 		(company "ESP32 Bit Pirate")
 	)
 	(lib_symbols
@@ -12982,7 +12982,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

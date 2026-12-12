@@ -3,4 +3,7 @@
 	(lib (name "TA-3532S-A2") (type "KiCad") (uri "${KIPRJMOD}/Libraries/TA-3532S-A2/TA-3532S-A2.kicad_sym") (options "") (descr ""))
 	(lib (name "ESP32-S3-DEVKITC-1-N8R2") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ESP32-S3-DEVKITC-1-N8R2/ESP32-S3-DEVKITC-1-N8R2.kicad_sym") (options "") (descr ""))
 	(lib (name "ESP32-Bit-Pirate-Logo") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ESP32-Bit-Pirate-Logo/ESP32-Bit-Pirate-Logo.kicad_sym") (options "") (descr ""))
+	(lib (name "SN74LXC1T14") (type "KiCad") (uri "${KIPRJMOD}/Libraries/SN74LXC1T14/SN74LXC1T14.kicad_sym") (options "") (descr ""))
+	(lib (name "CONN-TH_HX25418-10WA") (type "KiCad") (uri "${KIPRJMOD}/Libraries/HX25418/CONN-TH_HX25418-10WA.kicad_sym") (options "") (descr ""))
+	(lib (name "TS5A3157DBVR") (type "KiCad") (uri "${KIPRJMOD}/Libraries/TS5A3157/TS5A3157DBVR.kicad_sym") (options "") (descr ""))
 )
