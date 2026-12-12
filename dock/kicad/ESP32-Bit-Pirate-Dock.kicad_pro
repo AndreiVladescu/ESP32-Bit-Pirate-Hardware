@@ -1010,7 +1010,7 @@
     ]
   ],
   "text_variables": {
-    "BOARD_VER": "4"
+    "BOARD_VER": "1.4"
   },
   "tuning_profiles": {
     "meta": {

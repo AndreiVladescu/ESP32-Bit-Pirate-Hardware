@@ -114,6 +114,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -151,7 +152,7 @@
 			(outputdirectory "/home/admin-andrei/Downloads/esp32_bus_pirate_dock_outputs/")
 		)
 	)
-	(property "BOARD_VER" "4")
+	(property "BOARD_VER" "1.4")
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "F.Cu")
 		(uuid "03b30a95-9244-4dc9-849e-bce740ac1709")
