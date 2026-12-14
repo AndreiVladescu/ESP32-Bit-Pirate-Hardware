@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ProjectFootprint") (type "KiCad") (uri "${KIPRJMOD}/footprint/ProjectFootprint.pretty") (options "") (descr "") (disabled))
+	(lib (name "logo") (type "KiCad") (uri "${KIPRJMOD}/library/logo.pretty") (options "") (descr ""))
+)
