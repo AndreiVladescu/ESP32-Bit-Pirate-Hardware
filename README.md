@@ -51,19 +51,24 @@ A big thank you to [**PCBWay**](https://www.pcbway.com/) for sponsoring and manu
 
 ## 🔧 Hardware status
 
-Current hardware revision: **V3**
+Current hardware revision: **V1.4**
 
-The markings on the PCB for the serial number `V0-YYWW-XXXXX` are as follows:
+The markings on the PCB for the serial number `V<version>-YYWW-XXXXX` are as follows:
 
-- version `0`
+- hardware version
 - year and week number when these PCBs were produced
 - incrementing number of the current batch
 
-An example PCB with these markings would be `V3-2613-00512`, where:
+An example PCB with these markings would be `V1.4-2613-00512`, where:
 
-- version number is `3`
+- version number is `1.4`
 - the year is `2026`, and the week is `13`
 - this is the `512th` PCB made in that respective week
+
+> [!WARNING]
+> **V3 boards: do not use the 5V setting.**
+> Boards marked `V3-…` are the previous revision, made before the version numbering was reset. On these boards, setting the I/O voltage switch to **5V** damages U3 (TS5A3157) and makes U5 (TXS0108E) run hot, even with nothing connected ([issue #19](https://github.com/AndreiVladescu/ESP32-Bit-Pirate-Hardware/issues/19)).
+> V3 boards remain safe to use at **1.8V** and **3.3V**. This is fixed in **V1.4**.
 
 <div align="center">
 
@@ -78,7 +83,7 @@ An example PCB with these markings would be `V3-2613-00512`, where:
 
 2. 🏭 **Fabricate the dock**
    - Send the gerbers in `dock/gerbers/` to your PCB manufacturer of choice.
-   - Use `dock/BOM.csv` to source the components for assembly.
+   - Use `dock/BOM.csv` to source the components, and `dock/positions.csv` for pick-and-place assembly.
 
 3. 🖨️ **Print the enclosure** *(optional)*
    - Print the two-piece case from `dock/3d_models/` on an FDM printer with a 0.4 mm nozzle.
@@ -95,6 +100,7 @@ An example PCB with these markings would be `V3-2613-00512`, where:
 - `dock/gerbers/` — PCB fabrication outputs
 - `dock/schematic.pdf` — exported schematic reference
 - `dock/BOM.csv` — bill of materials
+- `dock/positions.csv` — component placement (pick-and-place) file
 - `dock/3d_models/` — 3D models for the dock and a WIP case
 - `c5_adapter/` — KiCad design files for the companion C5 adapter board
 - `images/` — presentation images
@@ -136,6 +142,7 @@ These boards can be acquired through the official Espressif manufacturer and its
 - To **fabricate the PCB**, use the files in `dock/gerbers/`.
 - To **inspect or modify** the design, use the original KiCad source files in `dock/kicad/`.
 - To **source components**, use `dock/BOM.csv`.
+- For **automated assembly**, use `dock/positions.csv` together with the BOM.
 
 ## 📐 Case Design
 
@@ -167,4 +174,5 @@ Any third-party trademarks, datasheets, and separately licensed materials remain
 >
 > *   Do **not** connect peripherals using other voltage levels — doing so may **damage your ESP32 or the dock**.
 > *   Always confirm the selected I/O voltage before powering up connected hardware.
+> *   On **V3** boards, do **not** select **5V**; see [Hardware status](#-hardware-status).
 >
