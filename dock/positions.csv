@@ -1,10 +1,10 @@
 ﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
-115.1125,-114.075,0.0,top,C1,,,C_0805_2012Metric,1u,smt
+115.1125,-114.075,0.0,top,C1,,,C_0805_2012Metric,0.1u,smt
 84.328,-86.0806,-90.0,top,C11,,,C_0805_2012Metric,0.1u,smt
 92.2782,-84.836,-90.0,top,C12,,,C_0805_2012Metric,0.1u,smt
 92.2782,-88.3412,90.0,top,C13,,,C_0805_2012Metric,0.1u,smt
 114.8125,-103.425,0.0,top,C2,,,CP_Elec_5x4.5,22u,smt
-115.1125,-107.625,0.0,top,C3,,,C_0805_2012Metric,1u,smt
+115.1125,-107.625,0.0,top,C3,,,C_0805_2012Metric,0.1u,smt
 92.875,-106.575,180.0,top,C4,,,C_0805_2012Metric,0.1u,smt
 96.775,-106.575,0.0,top,C5,,,C_0805_2012Metric,0.1u,smt
 88.775,-95.075,90.0,top,C6,,,C_0805_2012Metric,0.1u,smt

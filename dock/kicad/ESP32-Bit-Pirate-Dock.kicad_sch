@@ -10386,7 +10386,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "0.1u"
 			(at 270.51 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11813,7 +11813,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "0.1u"
 			(at 228.6 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)

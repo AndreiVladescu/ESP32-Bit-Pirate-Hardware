@@ -1,6 +1,5 @@
 ﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,LCSC Part,KiLib_Generator,Sim.Pins,Height,Mouser Part Number,Mouser Price/Stock,Manufacturer_Name
-"C1, C3",2,1u,C_0805_2012Metric,,,,smt,Unpolarized capacitor,C2169721,,,,,,
-"C11, C12, C13, C4, C5, C6, C7",7,0.1u,C_0805_2012Metric,,,,smt,Unpolarized capacitor,C2169721,SMD_2terminal_chip_molded,,,,,
+"C1, C11, C12, C13, C3, C4, C5, C6, C7",9,0.1u,C_0805_2012Metric,,,,smt,Unpolarized capacitor,C2169721,SMD_2terminal_chip_molded,,,,,
 C2,1,22u,CP_Elec_5x4.5,,,,smt,Polarized capacitor,C20607181,,,,,,
 "C8, C9",2,4.7u,C_0805_2012Metric,,,,smt,Unpolarized capacitor,C1779,,,,,,
 CN1,1,HX25418-10WA,CONN-TH_HX25418-10WA,,,,tht,,C704586,,,,,,
@@ -14,13 +13,6 @@ J7,1,Conn_02x03,PinHeader_2x03_P2.54mm_Vertical,,,,tht,"Generic connector, doubl
 R4,1,10k,R_0805_2012Metric,,,,smt,Resistor,C2075508,,,,,,
 SW1,1,TA-3532S-A2,SW-SMD_8P-L13.0-W3.5-P2.00,,,,smt,,C514040,,,,,,
 SW_1,1,SW_BOOT,SW_SPST_PTS645Sx43SMTR92,,,,smt,"Push button switch, generic, separate symbols, four pins",C455114,,,,,,
-TP1,1,+3.3V,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
-TP2,1,+1.8V,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
-TP3,1,+5V,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
-TP4,1,GND,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
-TP5,1,VIO,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
-TP6,1,SEL,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
-TP7,1,~{SEL},TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
 U2,1,TLV75518PDBV,SOT-23-5,,,,smt,"500mA Low Dropout Voltage Regulator, Fixed Output 1.8V, SOT-23-5",C2877863,,,,,,
 U3,1,TS5A3157DBVR,SOT95P280X145-6N,,TS5A3157DBVR,,smt,"Analog SW Single SPDT 5.5V 6-Pin SOT-23 Texas Instruments TS5A3157DBVR, Analogue SPDT Switch Single SPDT, 3 V, 5 V, 6-Pin SOT-23",C42428253,,,1.45,595-TS5A3157DBVR,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TS5A3157DBVR?qs=0O%2FZFlpUpJUE%2F9RUWXxdeQ%3D%3D,Texas Instruments
 "U4, U5",2,TXS0108EPW,Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm,,,,smt,"Bidirectional  level-shifting voltage translator, TSSOP-20",C17206,,,,,,

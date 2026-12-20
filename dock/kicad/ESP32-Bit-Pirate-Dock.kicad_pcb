@@ -3848,7 +3848,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "0.1u"
 			(at -0.2 -2 0)
 			(layer "F.Fab")
 			(uuid "612d8aca-f9ba-4623-b109-94b83b7c9ced")
@@ -14971,7 +14971,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "0.1u"
 			(at 3.3 0.25 0)
 			(layer "F.Fab")
 			(uuid "819e0ac4-cffb-4118-b229-59e9a3c1c21c")
