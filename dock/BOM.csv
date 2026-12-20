@@ -1,23 +1,28 @@
-"Reference";"Qty";"Value";"Footprint";"Description"
-"C1,C3";"2";"1u";"Capacitor_SMD:C_0805_2012Metric";"Unpolarized capacitor"
-"C2";"1";"22u";"Capacitor_SMD:CP_Elec_5x4.5";"Polarized capacitor"
-"C4,C5,C6,C7,C11,C12,C13";"7";"0.1u";"Capacitor_SMD:C_0805_2012Metric";"Unpolarized capacitor"
-"C8,C9";"2";"4.7u";"Capacitor_SMD:C_0805_2012Metric";"Unpolarized capacitor"
-"CN1";"1";"HX25418-10WA";"HX25418:CONN-TH_HX25418-10WA";""
-"D1";"1";"RED";"LED_SMD:LED_0805_2012Metric";"Light emitting diode"
-"D2";"1";"ORANGE";"LED_SMD:LED_0805_2012Metric";"Light emitting diode"
-"D3";"1";"BLUE";"LED_SMD:LED_0805_2012Metric";"Light emitting diode"
-"J1,J5,J6";"3";"Conn_01x22";"Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical";"Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)"
-"J2,J4";"2";"Conn_01x22";"Connector_PinHeader_2.54mm:PinHeader_1x22_P2.54mm_Vertical";"Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)"
-"J3";"1";"Conn_01x10V";"Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical";""
-"J7";"1";"Conn_02x03";"Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical";"Generic connector, double row, 02x03, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-"R1,R2,R3";"3";"1k";"Resistor_SMD:R_0805_2012Metric";"Resistor"
-"R4";"1";"10k";"Resistor_SMD:R_0805_2012Metric";"Resistor"
-"SW1";"1";"TA-3532S-A2";"TA-3532S-A2:SW-SMD_8P-L13.0-W3.5-P2.00";""
-"SW_1";"1";"SW_BOOT";"Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92";"Push button switch, generic, separate symbols, four pins"
-"U1";"1";"ESP32-S3-DEVKITC-1-N8R2";"ESP32-S3-DEVKITC-1-N8R2:XCVR_ESP32-S3-DEVKITC-1-N8R2";""
-"U2";"1";"TLV75518PDBV";"Package_TO_SOT_SMD:SOT-23-5";"500mA Low Dropout Voltage Regulator, Fixed Output 1.8V, SOT-23-5"
-"U3";"1";"TS5A3157DBVR";"TS5A3157:SOT95P280X145-6N";"Analog SW Single SPDT 5.5V 6-Pin SOT-23 Texas Instruments TS5A3157DBVR, Analogue SPDT Switch Single SPDT, 3 V, 5 V, 6-Pin SOT-23"
-"U4,U5";"2";"TXS0108EPW";"Package_SO:Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm";"Bidirectional  level-shifting voltage translator, TSSOP-20"
-"U6,U7";"2";"TMUX1574PW";"Package_SO:TSSOP-16_4.4x5mm_P0.65mm";"Low Capacitance and low resistance 2Ω, 4-Channel, 2:1 Switch, Powered-off Protection with 1.8V logic, 1.5 - 5.5V, TSSOP-16"
-"U8,U9";"2";"SN74LXC1T14DCK";"Package_TO_SOT_SMD:SOT-353_SC-70-5";"Single Bit Dual-Supply Inverting Translator with Schmitt-Trigger Input, SC70-5"
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,LCSC Part,KiLib_Generator,Sim.Pins,Height,Mouser Part Number,Mouser Price/Stock,Manufacturer_Name
+"C1, C3",2,1u,C_0805_2012Metric,,,,smt,Unpolarized capacitor,C2169721,,,,,,
+"C11, C12, C13, C4, C5, C6, C7",7,0.1u,C_0805_2012Metric,,,,smt,Unpolarized capacitor,C2169721,SMD_2terminal_chip_molded,,,,,
+C2,1,22u,CP_Elec_5x4.5,,,,smt,Polarized capacitor,C20607181,,,,,,
+"C8, C9",2,4.7u,C_0805_2012Metric,,,,smt,Unpolarized capacitor,C1779,,,,,,
+CN1,1,HX25418-10WA,CONN-TH_HX25418-10WA,,,,tht,,C704586,,,,,,
+D1,1,RED,LED_0805_2012Metric,,,,smt,Light emitting diode,,,1=K 2=A,,,,
+D2,1,ORANGE,LED_0805_2012Metric,,,,smt,Light emitting diode,,,1=K 2=A,,,,
+D3,1,BLUE,LED_0805_2012Metric,,,,smt,Light emitting diode,,,1=K 2=A,,,,
+"J1, J5, J6",3,Conn_01x22,PinSocket_1x22_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)",C7499337,,,,,,
+"J2, J4",2,Conn_01x22,PinHeader_1x22_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)",C725954,,,,,,
+J7,1,Conn_02x03,PinHeader_2x03_P2.54mm_Vertical,,,,tht,"Generic connector, double row, 02x03, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)",C225518,,,,,,
+"R1, R2, R3",3,1k,R_0805_2012Metric,,,,smt,Resistor,C103913,,,,,,
+R4,1,10k,R_0805_2012Metric,,,,smt,Resistor,C2075508,,,,,,
+SW1,1,TA-3532S-A2,SW-SMD_8P-L13.0-W3.5-P2.00,,,,smt,,C514040,,,,,,
+SW_1,1,SW_BOOT,SW_SPST_PTS645Sx43SMTR92,,,,smt,"Push button switch, generic, separate symbols, four pins",C455114,,,,,,
+TP1,1,+3.3V,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
+TP2,1,+1.8V,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
+TP3,1,+5V,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
+TP4,1,GND,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
+TP5,1,VIO,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
+TP6,1,SEL,TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
+TP7,1,~{SEL},TestPoint_Pad_D1.0mm,,,,tht,test point,,,,,,,
+U2,1,TLV75518PDBV,SOT-23-5,,,,smt,"500mA Low Dropout Voltage Regulator, Fixed Output 1.8V, SOT-23-5",C2877863,,,,,,
+U3,1,TS5A3157DBVR,SOT95P280X145-6N,,TS5A3157DBVR,,smt,"Analog SW Single SPDT 5.5V 6-Pin SOT-23 Texas Instruments TS5A3157DBVR, Analogue SPDT Switch Single SPDT, 3 V, 5 V, 6-Pin SOT-23",C42428253,,,1.45,595-TS5A3157DBVR,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TS5A3157DBVR?qs=0O%2FZFlpUpJUE%2F9RUWXxdeQ%3D%3D,Texas Instruments
+"U4, U5",2,TXS0108EPW,Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm,,,,smt,"Bidirectional  level-shifting voltage translator, TSSOP-20",C17206,,,,,,
+"U6, U7",2,TMUX1574PW,TSSOP-16_4.4x5mm_P0.65mm,,,,smt,"Low Capacitance and low resistance 2Ω, 4-Channel, 2:1 Switch, Powered-off Protection with 1.8V logic, 1.5 - 5.5V, TSSOP-16",C2673443,,,,,,
+"U8, U9",2,SN74LXC1T14DCK,SOT-353_SC-70-5,,SN74LXC1T14DCKR,,smt,"Single Bit Dual-Supply Inverting Translator with Schmitt-Trigger Input, SC70-5",,package/gullwing,,,,,Texas Instruments

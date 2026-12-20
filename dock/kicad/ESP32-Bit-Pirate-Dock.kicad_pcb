@@ -2844,6 +2844,32 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83d3f8cc-5171-4d27-a2b9-7d1d3e9f3d4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SN74LXC1T14DCKR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e13537bc-8468-40da-bb19-c8ed4fdf589b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/4e83f8d5-a547-42b8-8426-b71a9f8b331b/4b5c0886-8d25-41e3-8c85-5724f7b1bbab")
 		(sheetname "/Voltage Level Translator/")
 		(sheetfile "voltage_level_translator.kicad_sch")
@@ -15542,6 +15568,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1d52f5d9-a2a7-498f-9111-83173956c3fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52fcd0d3-f6df-49e1-a7bf-62766e3a4041")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SN74LXC1T14DCKR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f408d9a-1b94-4fc4-a17b-b32083317044")
 			(effects
 				(font
 					(size 1 1)
