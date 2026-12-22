@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CAN_RS485") (type "KiCad") (uri "${KIPRJMOD}/Libraries/CAN_RS485.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,5 @@
+(version 1)
+# Isolation barrier: dock-side copper to bus-side copper
+(rule "Isolation barrier"
+  (constraint clearance (min 6.5mm))
+  (condition "(A.hasNetclass('PRI') || A.hasNetclass('PRI_PWR')) && (B.hasNetclass('ISO') || B.hasNetclass('ISO_PWR'))"))
