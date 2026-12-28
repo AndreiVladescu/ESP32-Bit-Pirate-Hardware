@@ -156,9 +156,17 @@ The current design uses two pieces, which can be printed using an FDM printer wi
 
 </div>
 
-## 🤝 Related Project
+## 🤝 Related Projects
 
 This dock is built to complement [**ESP32-Bit-Pirate**](https://github.com/geo-tp/ESP32-Bit-Pirate) by [geo-tp](https://github.com/geo-tp) — an open-source firmware that turns your device into a multi-protocol hacker's tool, inspired by the [Bus Pirate](https://buspirate.com/) project.
+
+### 🧰 Community hardware
+
+Third-party hardware designs built around the same firmware, maintained by their own authors and **not** part of this repository:
+
+| Project | What it is | Notes |
+|---------|------------|-------|
+| [**Kraken-Kit**](https://github.com/Lab217MX/Kraken-Kit) | ESP32-S3-DevKitC carrier board with plug-in NFC (PN532), Ethernet (W5500) and Sub-GHz / 2.4 GHz (CC1101 + nRF24L01) modules | Independent design by [Lab217MX](https://github.com/Lab217MX); KiCad and EasyEDA Pro sources, gerbers, BOM and pick-and-place included. MIT licensed. |
 
 ## 📜 License
 
